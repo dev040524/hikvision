@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "cameramonitor",
+  "version": "${version}",
+  "name": "Hikvision",
+  "description": "Client-side cameras, monitors, and a photo-camera mode for Minecraft.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/cameramonitor/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.cameramonitor.CameraMonitorClient"],
+    "modmenu": ["com.cameramonitor.ModMenuIntegration"]
+  },
+  "mixins": ["cameramonitor.mixins.json", "cameramonitor.optional.mixins.json"],
+  "accessWidener": "cameramonitor.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

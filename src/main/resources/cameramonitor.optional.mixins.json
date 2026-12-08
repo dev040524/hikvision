@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "com.cameramonitor.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererAccessor", "GameRendererMixin", "InputMixin", "BipedModelMixin", "InGameHudMixin", "MouseMixin", "PlayerHeldItemMixin", "FirstPersonItemMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

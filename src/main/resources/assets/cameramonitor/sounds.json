@@ -1,0 +1,123 @@
+{
+  "switch": {
+    "sounds": [
+      {
+        "name": "cameramonitor:switch",
+        "volume": 0.8
+      }
+    ]
+  },
+  "open": {
+    "sounds": [
+      {
+        "name": "cameramonitor:open",
+        "volume": 0.8
+      }
+    ]
+  },
+  "alert": {
+    "sounds": [
+      {
+        "name": "cameramonitor:alert",
+        "volume": 0.04
+      }
+    ]
+  },
+  "nosignal": {
+    "sounds": [
+      {
+        "name": "cameramonitor:nosignal",
+        "volume": 0.12,
+        "stream": true
+      }
+    ]
+  },
+  "shutter": {
+    "sounds": [
+      {
+        "name": "cameramonitor:shutter",
+        "volume": 0.7
+      }
+    ]
+  },
+  "close": {
+    "sounds": [
+      {
+        "name": "cameramonitor:close",
+        "volume": 0.5
+      }
+    ]
+  },
+  "auto_on": {
+    "sounds": [
+      {
+        "name": "cameramonitor:auto_on",
+        "volume": 0.4
+      }
+    ]
+  },
+  "auto_off": {
+    "sounds": [
+      {
+        "name": "cameramonitor:auto_off",
+        "volume": 0.4
+      }
+    ]
+  },
+  "zoom": {
+    "sounds": [
+      {
+        "name": "cameramonitor:zoom",
+        "volume": 0.25
+      }
+    ]
+  },
+  "photo_shutter": {
+    "sounds": [
+      {
+        "name": "cameramonitor:photo_shutter",
+        "volume": 0.9
+      }
+    ]
+  },
+  "photo_open": {
+    "sounds": [
+      {
+        "name": "cameramonitor:photo_open",
+        "volume": 0.5
+      }
+    ]
+  },
+  "photo_close": {
+    "sounds": [
+      {
+        "name": "cameramonitor:photo_close",
+        "volume": 0.5
+      }
+    ]
+  },
+  "photo_focus": {
+    "sounds": [
+      {
+        "name": "cameramonitor:photo_focus",
+        "volume": 0.4
+      }
+    ]
+  },
+  "photo_timer": {
+    "sounds": [
+      {
+        "name": "cameramonitor:photo_timer",
+        "volume": 0.5
+      }
+    ]
+  },
+  "photo_click": {
+    "sounds": [
+      {
+        "name": "cameramonitor:photo_click",
+        "volume": 0.45
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+ "targets": {
+  "swap": {}
+ },
+ "passes": [
+  {
+   "vertex_shader": "minecraft:core/screenquad",
+   "fragment_shader": "cameramonitor:post/pixel",
+   "inputs": [
+    {
+     "sampler_name": "In",
+     "target": "minecraft:main",
+     "bilinear": true
+    }
+   ],
+   "output": "swap",
+   "uniforms": {
+    "FeedConfig": [
+     {
+      "name": "Params",
+      "type": "vec4",
+      "value": [
+       5.0,
+       0.05,
+       0.1,
+       0.35
+      ]
+     },
+     {
+      "name": "Tint",
+      "type": "vec4",
+      "value": [
+       1,
+       1,
+       1,
+       0
+      ]
+     },
+     {
+      "name": "Weak",
+      "type": "vec4",
+      "value": [
+       0.333,
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "vertex_shader": "minecraft:core/screenquad",
+   "fragment_shader": "minecraft:post/blit",
+   "inputs": [
+    {
+     "sampler_name": "In",
+     "target": "swap",
+     "bilinear": true
+    }
+   ],
+   "output": "minecraft:main",
+   "uniforms": {
+    "BlitConfig": [
+     {
+      "name": "ColorModulate",
+      "type": "vec4",
+      "value": [
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

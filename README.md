@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="src/main/resources/assets/cameramonitor/icon.png" width="160" alt="HIKVision">
+  <img src="src/main/resources/assets/cameramonitor/icon.png" width="160" alt="Hikvision">
 </p>
 
-<h1 align="center">HIKVision</h1>
+<h1 align="center">Hikvision</h1>
 
 <p align="center">
   Клиентский мод для Minecraft: камеры наблюдения и мониторы из обычных голов игроков.<br>
@@ -10,13 +10,14 @@
 </p>
 
 <p align="center">
-  <b>Minecraft</b> 1.21.11 · <b>Fabric</b> · <b>Версия</b> 1.0.9 · <b>Только клиент</b>
+  <b>Minecraft</b> 1.21.11 · <b>Fabric</b> · <b>Версия</b> 1.2.0 beta · <b>Только клиент</b>
 </p>
 
 ---
 
 ## Содержание
 - [Возможности](#возможности)
+- [Нововведения 1.2.0 beta](CHANGELOG.md)
 - [Установка](#установка)
 - [Быстрый старт](#быстрый-старт)
 - [Как называть головы](#как-называть-головы)
@@ -51,7 +52,7 @@
 [Mod Menu](https://modrinth.com/mod/modmenu) — по желанию (нужен для окна настроек).
 
 1. Установите Fabric Loader для Minecraft 1.21.11.
-2. Положите `hikvision-1.0.9.jar` и Fabric API в папку `mods`.
+2. Положите `hikvision-1.2.0-beta.jar` и Fabric API в папку `mods`.
 3. Запустите игру. Устанавливать что-либо на сервер **не нужно**.
 
 ## Быстрый старт
@@ -216,14 +217,13 @@
 Если что-то не работает, откройте *Issue* и приложите `logs/latest.log` и версии Minecraft/Fabric/мода.
 
 ## Сборка из исходников
-Нужны JDK 21 и Gradle.
+Нужен JDK 21. В проект включён Gradle Wrapper.
 
 ```bash
-gradle wrapper --gradle-version 9.2.1   # один раз
 ./gradlew build
 ```
 
-Готовый файл: `build/libs/hikvision-1.0.9.jar`. Версии зависимостей (Yarn, Loader, Fabric API, Mod Menu) указаны в `gradle.properties`; актуальные значения — на [fabricmc.net/develop](https://fabricmc.net/develop/).
+Готовый файл: `build/libs/hikvision-1.2.0-beta.jar`. Версии зависимостей (Yarn, Loader, Fabric API, Mod Menu) указаны в `gradle.properties`; актуальные значения — на [fabricmc.net/develop](https://fabricmc.net/develop/).
 
 Структура:
 - `src/main/java/com/cameramonitor` — логика (поиск камер, сигнал, перехват взаимодействий, звуки, конфиг);
@@ -234,4 +234,4 @@ gradle wrapper --gradle-version 9.2.1   # один раз
 ## Лицензия и примечания
 - Код распространяется по лицензии MIT (файл `LICENSE`).
 - Звуки `switch`, `open`, `alert`, `nosignal` созданы из предоставленных автором файлов; остальные сгенерированы программно. Если вы публикуете мод, убедитесь, что у исходных файлов есть лицензия, разрешающая распространение.
-- Название «HIKVision» используется как условное. Мод не связан с компанией Hikvision и не одобрен ею.
+- Название «Hikvision» используется как условное. Мод не связан с компанией Hikvision и не одобрен ею.
